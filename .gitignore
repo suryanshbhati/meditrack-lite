@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables - NEVER commit these
+backend/.env
+frontend/.env
+frontend/.env.production
+
+# Python
+ai-service/venv/
+ai-service/__pycache__/
+ai-service/*.pyc
+
+# Build output
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
